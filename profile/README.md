@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://x.com/neurotabs"><img alt="Follow us on X" src="https://img.shields.io/badge/Follow_us_on_X-000000?style=flat&logo=x&logoColor=white"></a>
-  <a href="https://huggingface.co/neurotabs"><img alt="NeuroTabs on Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black"></a>
+  <a href="https://huggingface.co/neurotabs"><img alt="NeuroTabs on Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=white"></a>
   <a href="https://neurotabs.github.io/"><img alt="Visit NeuroTabs" src="https://img.shields.io/badge/Visit_NeuroTabs-2563EB?style=flat&logo=googlechrome&logoColor=white"></a>
 </p>
 
