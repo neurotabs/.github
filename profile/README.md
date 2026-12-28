@@ -20,10 +20,8 @@ NeuroTabs is a tabular AI lab. We build open, privacy-first tools for working wi
 
 ## What we care about
 
-- **Open to tabular foundation models.** We build tools that can work with tabular foundation models, so better models can be plugged in as they appear.
-- **Privacy first.** Your data stays on your computer. Cloud AI models see only a table's structure and summaries, never the rows.
-- **Transparent.** Every result comes with the code that made it, so you can check it and re-run it.
-- **Open.** Our tools are open source.
+- **Tabular foundation models.** We build tools that can work with tabular foundation models, so better models can be plugged in as they appear.
+- **Privacy first.** On Studio your data stays on your computer. Cloud AI models see only a table's structure and summaries, never the rows.
 
 ## Status
 
