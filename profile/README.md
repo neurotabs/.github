@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://x.com/neurotabs"><img alt="Follow us on X" src="https://img.shields.io/badge/Follow_us_on_X-000000?style=flat&logo=x&logoColor=white"></a>
-  <a href="https://huggingface.co/neurotabs"><img alt="NeuroTabs on Hugging Face" src="https://img.shields.io/badge/Hugging_Face-neurotabs-FFD21E?style=flat&logo=huggingface&logoColor=black"></a>
+  <a href="https://huggingface.co/neurotabs"><img alt="NeuroTabs on Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black"></a>
   <a href="https://neurotabs.github.io/"><img alt="Visit NeuroTabs" src="https://img.shields.io/badge/Visit_NeuroTabs-2563EB?style=flat&logo=googlechrome&logoColor=white"></a>
 </p>
 
@@ -20,6 +20,7 @@ NeuroTabs is a tabular AI lab. We build open, privacy-first tools for working wi
 
 ## What we care about
 
+- **Open to tabular foundation models.** We build tools that can work with tabular foundation models, so better models can be plugged in as they appear.
 - **Privacy first.** Your data stays on your computer. Cloud AI models see only a table's structure and summaries, never the rows.
 - **Transparent.** Every result comes with the code that made it, so you can check it and re-run it.
 - **Open.** Our tools are open source.
